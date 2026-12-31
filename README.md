@@ -98,71 +98,14 @@ Hello  👋, <br>This is Challal Hanane , Creative Girl , Passionate about Web D
   <a href="https://www.netacad.com/cisco-packet-tracer"><img src="https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=for-the-badge" alt="Cisco Packet Tracer"></a>
 </p>
 
-## Projets sélectionnés
 
-<table>
-<tr><td width="50%"><a href="https://github.com/yassine-ait-ali-oumghar/NetGuard"><img src="./assets/project-cards/netguard.svg" alt="NetGuard" width="100%"></a></td><td width="50%"><a href="https://github.com/yassine-ait-ali-oumghar/projet-gestion_de_banque-"><img src="./assets/project-cards/novabank.svg" alt="NovaBank" width="100%"></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/yassine-ait-ali-oumghar/projet-blog-multi-utilisateur"><img src="./assets/project-cards/blog.svg" alt="Blog Multi-Utilisateur" width="100%"></a></td><td width="50%"><a href="https://github.com/yassine-ait-ali-oumghar/British"><img src="./assets/project-cards/british.svg" alt="British Style" width="100%"></a></td></tr>
-</table>
 
-<details>
-<summary>Détails et autres projets</summary>
 
-### [NetGuard](https://github.com/yassine-ait-ali-oumghar/NetGuard) — Gestion d'infrastructure réseau
 
-Application console Java (architecture MVC) pour administrer les équipements réseau, les techniciens et les incidents.
 
-- CRUD complet des équipements, techniciens et incidents, avec affectation et filtre des incidents critiques
-- Import/export CSV avec remappage des identifiants de relations
-- Persistance Hibernate/PostgreSQL ; mot de passe de base injecté par variable d'environnement
 
-**Stack :** Java 21 · Hibernate · PostgreSQL · Maven
 
-### [NovaBank](https://github.com/yassine-ait-ali-oumghar/projet-gestion_de_banque-) — Gestion bancaire web
 
-Application web de gestion de comptes et de transactions avec suivi financier et génération de rapports PDF.
-
-- Gestion des comptes, opérations et historique côté utilisateur
-- Export de documents PDF via ReportLab / xhtml2pdf
-- Interface responsive basée sur Bootstrap 5
-
-**Stack :** Python · Django · MySQL · Bootstrap 5
-
-### [Blog Multi-Utilisateur](https://github.com/yassine-ait-ali-oumghar/projet-blog-multi-utilisateur) — Plateforme de publication
-
-Blog multi-utilisateurs combinant une API Laravel et une SPA Vue.js 3.
-
-- Authentification et gestion des utilisateurs
-- Création et administration de contenu via interface SPA
-
-**Stack :** PHP · Laravel · Vue.js 3 · MySQL
-
-### [British Style](https://github.com/yassine-ait-ali-oumghar/British) — Catalogue & vendeurs
-
-Application Django dédiée à la gestion des vendeurs et du catalogue de produits, prête au déploiement conteneurisé.
-
-- Applications `core` (pages publiques) et `vendor` (gestion des vendeurs)
-- Configuration Docker Compose et jeux de données de démonstration
-
-**Stack :** Python · Django · Docker · Bootstrap 5
-
-<details>
-<summary>Autres projets</summary>
-
-- [projet-restaurant](https://github.com/yassine-ait-ali-oumghar/projet-restaurant) — Site de restaurant (carte, réservation, mini-jeux) en HTML/CSS/JavaScript.
-- [atelier_g3_yassine-ait-ali-oumghar](https://github.com/yassine-ait-ali-oumghar/atelier_g3_yassine-ait-ali-oumghar) — Backend e-commerce en Python/Django réalisé en projet de groupe.
-
-</details>
-
----
-
-</details>
-
-## Objectif professionnel
-
-Je recherche une première expérience ou un stage en **administration réseau, ingénierie système ou développement backend**, pour travailler sur des infrastructures réelles et approfondir la sécurité des systèmes et des réseaux.
-
----
 
 ## Contributions
 
