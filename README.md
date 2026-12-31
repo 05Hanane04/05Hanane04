@@ -40,13 +40,22 @@ Hello  👋, <br>This is Challal Hanane , Creative Girl , Passionate about Web D
 
 
 
+
 <p align="center">
   <img
     src="https://github-stats-extended.vercel.app/api?username=05Hanane04&show_icons=true&theme=transparent&title_color=FF85B3&icon_color=FF1493&text_color=FFD1E3&border_color=FF69B4&bg_color=0D1117&border_radius=15"
     alt="Statistiques GitHub de Hanane"
     width="60%"
   />
+  <br/>
+  <img
+    src="https://cute-cat-avatars.laosing-cors.workers.dev/api/v1/announcer"
+    alt="Cute Kitty"
+    width="130"
+  />
 </p>
+
+
 
 
 
