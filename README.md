@@ -13,6 +13,8 @@ Hello  👋, <br>This is Challal Hanane , Creative Girl , Passionate about Web D
 
 
 
+## Contributions
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
   ![snake gif](https://github.com/05Hanane04/05Hanane04/blob/output/github-snake-dark.svg)
 
@@ -107,14 +109,7 @@ Hello  👋, <br>This is Challal Hanane , Creative Girl , Passionate about Web D
 
 
 
-## Contributions
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yassine-ait-ali-oumghar/yassine-ait-ali-oumghar/output/github-contribution-grid-snake-dark.svg">
-    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/yassine-ait-ali-oumghar/yassine-ait-ali-oumghar/output/github-contribution-grid-snake.svg" width="100%">
-  </picture>
-</p>
 
 ## Statistiques GitHub
 
@@ -125,13 +120,13 @@ Hello  👋, <br>This is Challal Hanane , Creative Girl , Passionate about Web D
 ## Contact
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yassine-ait-ali-oumghar/">
+  <a href="https://www.linkedin.com/in/hanane-challal/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://github.com/yassine-ait-ali-oumghar">
+  <a href="https://github.com/05Hanane04">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-  <a href="mailto:aitalioumghar@gmail.com">
+  <a href="mailto:hananchallal07@gmail.com">
     <img src="https://img.shields.io/badge/Email-555555?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
